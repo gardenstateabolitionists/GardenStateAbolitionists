@@ -33,7 +33,7 @@ interface GtagWindow {
  * no-ops if the Ads script hasn't loaded or the conversion label isn't set.
  *
  * @param action  Which conversion action fired (matches Google Ads UI)
- * @param value   Optional monetary value (unused today — Zeffy handles donations)
+ * @param value   Optional monetary value (unused today — PayPal handles donations)
  */
 export function fireAdsConversion(action: ConversionAction, value?: number) {
   if (typeof window === 'undefined') return;

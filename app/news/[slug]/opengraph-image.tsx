@@ -58,7 +58,7 @@ export default async function OGImage({ params }: { params: Promise<{ slug: stri
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={logoBase64}
-            width={44}
+            width={35}
             height={44}
             alt=""
           />

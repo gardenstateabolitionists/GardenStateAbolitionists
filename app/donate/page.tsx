@@ -6,16 +6,14 @@ import { orgInfo } from '@/lib/content';
 
 export const metadata: Metadata = {
   title: 'Donate',
-  description: 'Donate to Garden State Abolitionists. 100% of your gift funds education, legislative advocacy, and outreach across the state — no processing fees, secure via Zeffy.',
+  description: 'Donate to Garden State Abolitionists. Your gift funds education, legislative advocacy, and outreach across the state. Give securely through PayPal.',
   alternates: { canonical: '/donate' },
 };
 
-// Set NEXT_PUBLIC_ZEFFY_URL to the organization's own Zeffy donation-form
-// URL. The slug is NOT derivable from the org name — it is assigned when the
-// form is created — so this is read from the environment rather than guessed.
-// Empty means the donate CTAs render as a "coming soon" notice instead of
-// linking somewhere broken.
-const ZEFFY_URL = process.env.NEXT_PUBLIC_ZEFFY_URL || '';
+// The organization's PayPal donation link lives in lib/content.ts. Empty means
+// the donate CTAs render as a "coming soon" notice instead of linking somewhere
+// broken.
+const DONATION_URL = orgInfo.donationUrl;
 
 export default function DonatePage() {
   return (
@@ -85,12 +83,12 @@ export default function DonatePage() {
             <div className="bg-gradient-to-br from-green-50 to-green-100 border-2 border-green-700 p-8 rounded-lg text-center mb-8">
               <h3 className="text-2xl font-bold mb-4">Make a Donation</h3>
               <p className="text-gray-700 mb-6">
-                Your generous gift helps us continue the fight for the abolition of abortion. 100% of donations go directly to our mission.
+                Your generous gift helps us continue the fight for the abolition of abortion.
               </p>
 
               {/* Main Donate Button */}
               <DonateButton
-                href={ZEFFY_URL}
+                href={DONATION_URL}
                 variant="primary"
                 label="DONATE NOW"
                 source="main_button"
@@ -98,23 +96,8 @@ export default function DonatePage() {
               />
 
               <p className="text-sm text-gray-500 mt-4">
-                Secure payment processing via Zeffy - 100% goes to our mission
+                Secure payment processing via PayPal.
               </p>
-            </div>
-
-            {/* Recurring Donation */}
-            <div className="bg-[#1a1a1a] text-white p-8 rounded-lg text-center mb-8">
-              <h3 className="text-xl font-bold mb-3">Become a Monthly Partner</h3>
-              <p className="text-gray-300 mb-6">
-                Join our team of monthly supporters and provide sustained support for the abolition movement. Select &quot;Monthly&quot; on the donation form. Cancel anytime.
-              </p>
-              <DonateButton
-                href={ZEFFY_URL}
-                variant="secondary"
-                label="GIVE MONTHLY"
-                source="monthly_partner"
-                className="inline-block px-8 py-3 bg-white text-[#1a1a1a] font-bold hover:bg-gray-200 transition-colors rounded"
-              />
             </div>
 
             {/* Alternative Methods */}
@@ -169,6 +152,9 @@ export default function DonatePage() {
                 </div>
                 <p className="text-sm text-gray-600">Transparent</p>
               </div>
+              {/* Gated on taxStatus: a tax-deductibility claim is a legal
+                  representation and must not show before the IRS grants it. */}
+              {orgInfo.taxStatus && (
               <div className="flex-1 text-center">
                 <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-2">
                   <svg className="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -177,6 +163,7 @@ export default function DonatePage() {
                 </div>
                 <p className="text-sm text-gray-600">Tax-Deductible</p>
               </div>
+              )}
             </div>
             <p className="text-gray-600 mb-4">
               Have questions about donating?{' '}

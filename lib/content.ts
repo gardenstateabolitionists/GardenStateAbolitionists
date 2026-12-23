@@ -93,6 +93,12 @@ export const orgInfo = {
     country: 'US',
   },
   founded: '',
+  // The organization's PayPal.Me donation link, supplied by the client.
+  // PayPal.Me takes one-time gifts only (no recurring option), which is why
+  // /donate has no "monthly partner" box.
+  // Public by design (it is the link every donate button opens). Empty means
+  // the donate buttons render as a "coming soon" notice instead of a link.
+  donationUrl: 'https://paypal.me/newjerseyabolition',
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || '',
   // IRS Determination Letter — the official IRS document granting 501(c)(3)
   // status. Public via apps.irs.gov/pub/epostcard. This is the single most

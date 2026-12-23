@@ -202,7 +202,7 @@ export default async function HomePage() {
           <Image
             src="/images/gsa-logo.webp"
             alt="Garden State Abolitionists"
-            width={176}
+            width={141}
             height={176}
             className="h-32 md:h-44 w-auto mx-auto mb-6"
             priority

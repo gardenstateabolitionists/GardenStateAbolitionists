@@ -82,9 +82,9 @@ export default function RootLayout({
       <head>
         <link rel="alternate" type="application/rss+xml" title="Garden State Abolitionists - News" href="/feed.xml" />
         <link rel="preconnect" href="https://www.youtube.com" />
-        <link rel="preconnect" href="https://www.zeffy.com" />
+        <link rel="preconnect" href="https://www.paypal.com" />
         <link rel="dns-prefetch" href="https://www.youtube.com" />
-        <link rel="dns-prefetch" href="https://www.zeffy.com" />
+        <link rel="dns-prefetch" href="https://www.paypal.com" />
         {/* rel=me identity verification — tells Google/Mastodon/etc. that Garden State Abolitionists
             owns these social profiles. Backs the Knowledge Panel `sameAs`. */}
         {socialLinks.facebook && <link rel="me" href={socialLinks.facebook} />}

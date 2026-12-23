@@ -35,8 +35,8 @@ In `lib/content.ts`:
 
 Also required:
 
-- **`NEXT_PUBLIC_ZEFFY_URL`** — the donation form slug is assigned by Zeffy and
-  cannot be guessed. Donate CTAs stay inert until it is set.
+- **`orgInfo.donationUrl`** in `lib/content.ts` — the client's PayPal donation
+  link. Donate CTAs show "coming soon" until it is set.
 - **Domain** — `NEXT_PUBLIC_SITE_URL`, the apex→www redirect in
   `next.config.ts`, and `vercel.json` all currently assume
   `gardenstateabolitionists.com`. Update all three if the real domain differs.

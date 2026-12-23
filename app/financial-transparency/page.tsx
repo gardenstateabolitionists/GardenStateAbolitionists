@@ -188,16 +188,16 @@ export default function FinancialTransparencyPage() {
           <p className="text-gray-700 mb-4">
             Online donations are processed through{' '}
             <Link
-              href="https://www.zeffy.com/"
+              href="https://www.paypal.com/"
               className="text-green-800 underline hover:no-underline"
             >
-              Zeffy
+              PayPal
             </Link>
-            , a 100%-free donation platform that does not deduct any fees from your gift. This means
-            every dollar you donate reaches {orgInfo.legalName} directly.
+            . PayPal deducts a standard processing fee from each gift; the rest reaches{' '}
+            {orgInfo.legalName}.
           </p>
           <p className="text-gray-700 mb-10">
-            Zeffy is PCI DSS Level 1 compliant, and donations are transmitted over encrypted HTTPS
+            PayPal is PCI DSS Level 1 compliant, and donations are transmitted over encrypted HTTPS
             connections. {orgInfo.legalName} never stores your payment card information.
           </p>
 

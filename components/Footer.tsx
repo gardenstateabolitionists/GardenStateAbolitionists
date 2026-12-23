@@ -30,9 +30,9 @@ export default function Footer() {
             <Image
               src="/images/gsa-logo.webp"
               alt="Garden State Abolitionists Logo"
-              width={120}
+              width={96}
               height={120}
-              className=""
+              className="h-[120px] w-auto"
             />
           </div>
 

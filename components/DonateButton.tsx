@@ -8,22 +8,29 @@ interface DonateButtonProps {
   href: string;
   variant: 'primary' | 'secondary';
   label: string;
-  source: 'main_button' | 'monthly_partner';
+  source: 'main_button';
   children?: React.ReactNode;
   className?: string;
 }
 
 /**
- * Thin client wrapper around the Zeffy donate link so we can fire a PostHog
+ * Thin client wrapper around the PayPal donate link so we can fire a PostHog
  * event before the user navigates to the external donation platform. Everything
  * else on /donate stays server-rendered.
  */
 export default function DonateButton({ href, label, source, className }: DonateButtonProps) {
-  // UTM-tag the Zeffy hand-off so Zeffy's own reports (and PostHog on the
-  // return trip, if the user comes back) can attribute the donation to the
-  // exact button they clicked.
+  // No link configured yet: say so rather than render a link to nowhere.
+  if (!href) {
+    return (
+      <span aria-disabled="true" className={`${className ?? ''} opacity-60 cursor-not-allowed`}>
+        ONLINE GIVING COMING SOON
+      </span>
+    );
+  }
+  // UTM-tag the hand-off so PostHog (on the return trip, if the user comes
+  // back) can attribute the donation to the exact button they clicked.
   const tagged = withUtm(href, {
-    source: 'aam_website',
+    source: 'gsa_website',
     medium: 'cta',
     campaign: 'donate',
     content: source,

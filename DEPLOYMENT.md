@@ -41,7 +41,6 @@ Then, to make features actually work:
 | `RESEND_API_KEY`, `RESEND_FROM` | Transactional email. Sending domain must be verified in Resend first. |
 | `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` | Rate limiting on forms |
 | `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | Newsletter anti-spam |
-| `NEXT_PUBLIC_ZEFFY_URL` | Donate buttons. Inert until set. |
 | `NEXT_PUBLIC_CONTACT_EMAIL` | Contact page address |
 
 See `.env.example` for the full annotated list.

@@ -161,7 +161,7 @@ export default function Header() {
             <Image
               src="/images/gsa-logo.webp"
               alt="Garden State Abolitionists logo"
-              width={36}
+              width={29}
               height={36}
               className="h-9 w-auto"
             />

@@ -92,7 +92,7 @@ export default function MobileNav({ isOpen, onClose, navItems }: MobileNavProps)
             <Image
               src="/images/gsa-logo.webp"
               alt="Garden State Abolitionists logo"
-              width={32}
+              width={26}
               height={32}
               className="h-8 w-auto"
             />

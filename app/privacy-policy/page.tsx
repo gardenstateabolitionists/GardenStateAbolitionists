@@ -63,7 +63,7 @@ export default function PrivacyPolicyPage() {
             <li><strong>Vercel</strong> &mdash; website hosting, deployment, and content delivery. We also use Vercel Web Analytics, which collects anonymized page-view and usage data without setting any cookies or storing any personally identifiable information.</li>
             <li><strong>Neon</strong> &mdash; secure database hosting</li>
             <li><strong>Upstash</strong> &mdash; rate-limiting service (uses your IP address transiently to prevent form abuse; not stored beyond the rate-limit window)</li>
-            <li><strong>Zeffy</strong> &mdash; donation processing (when you choose to donate, you are directed to Zeffy&apos;s platform which has its own privacy policy)</li>
+            <li><strong>PayPal</strong> &mdash; donation processing (when you choose to donate, you are directed to PayPal&apos;s platform which has its own privacy policy)</li>
           </ul>
           <p>
             We do not sell, rent, or share your personal information with any third parties for

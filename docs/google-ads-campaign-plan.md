@@ -205,7 +205,7 @@ Sitelinks:
 ## Campaign 3: Donations
 
 **Landing page:** `/donate`
-**Conversion action:** `donate_clicked` (fires when the Zeffy CTA is clicked — we can't see the completed donation because Zeffy is off-platform)
+**Conversion action:** `donate_clicked` (fires when the PayPal CTA is clicked — we can't see the completed donation because PayPal is off-platform)
 
 ### Ad Group 3A — Donate to pro-life / abolition
 
@@ -233,20 +233,18 @@ Sitelinks:
 Headlines:
 ```
 Support New Jersey Abolition
-100% Goes to the Mission
+Give Securely via PayPal
 Fund the End of Abortion
-Give Monthly, Fight Weekly
-Donate to AAM Today
-No Fees — Zeffy Processing
-New Jersey 501(c)(3) Nonprofit
+Donate to GSA Today
+Every Gift Makes a Difference
 Stand With the Preborn
 ```
 
 Descriptions:
 ```
-100% of your gift funds the movement to abolish abortion in New Jersey. No processing fees.
+Your gift funds the movement to abolish abortion in New Jersey.
 Support education, legislative advocacy, and outreach across the state of New Jersey.
-Give once or become a monthly partner. Secure processing via Zeffy — every dollar goes further.
+Give securely through PayPal.
 ```
 
 Sitelinks:
